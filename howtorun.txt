@@ -1,0 +1,12 @@
+open in the code in  replit section
+
+save the api key
+
+open the shell in the menu of console field 
+
+in the shell type:
+$pip install --upgrade boltiotai
+
+run the code 
+
+
